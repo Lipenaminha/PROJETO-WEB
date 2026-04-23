@@ -1,0 +1,379 @@
+ul {
+    display: flex;              /* deixa horizontal */
+    justify-content: center;    /* centraliza no topo */
+    gap: 20px;                  /* espaço entre os itens */
+    list-style: none;           /* tira as bolinhas */
+    padding: 0;
+    margin: 0;
+    background-color: #6a0dad;  /* roxo */
+}
+
+ul li a {
+    color: white;               /* cor do texto */
+    text-decoration: none;     /* tira sublinhado */
+    padding: 10px 15px;
+    display: block;
+}
+
+ul li a:hover {
+    background-color: #176fc1; /* verde água */
+    color: white;
+    border-radius: 5px;
+}
+
+/* Centralizar */
+.foto {
+     display: block;
+    margin: 20px auto;
+
+    width: 200px;
+    height: 200px;
+
+    border-radius: 50%;
+
+    border: 4px solid transparent;
+
+    background-image: 
+        linear-gradient(white, white),
+        linear-gradient(0deg, blue, purple, blue);
+
+    background-origin: border-box;
+    background-clip: content-box, border-box;
+
+    animation: flutuar 3s ease-in-out infinite;
+}
+
+@keyframes flutuar {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.Felipão {
+    text-align: center;
+    font-size: 24px;
+    color: #ffffff;
+    margin-top: 10px;
+
+}
+
+body {
+    background-color: #020202;
+    color: white;
+    text-align: center;
+
+}
+
+/* Projetos */
+#projeto {
+    padding: 100 20px;
+    background: #0f0f0f;
+}
+
+#projeto h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 50px;
+    color: white;
+}
+
+.card-projeto {
+    background: #111118;
+    border: 1px solid rgba(142, 45, 226, 0.3);
+    border-radius: 20px;
+    padding: 30px;
+    transition: 0.4s ease;
+}
+
+.tag-projeto {
+
+    display: inline-block;
+    background: rgba(142, 45, 226, 0.2);
+    color: #8e2de2;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.card-projeto h3 { 
+        font-size: 20px;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.card-projeto p {
+    font-size: 14px;
+    color: #aaa;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.tecnologias {
+    margin-bottom: 20px;
+}
+
+.tecnologias span {
+    display: inline-block;
+    background: #1a1a22;
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    margin: 4px 4px 0 0;
+    color: #ccc;
+}
+
+.btn-github {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #8e2de2, #4a00e0);
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.card-projeto:hover {
+    transform: translateY(-10px);
+    border: 1px solid #8e2de2;
+    box-shadow: 0 0 25px rgba(142, 45, 226, 0.4);
+}
+
+/* Back end */
+
+.card-backend {
+    background: #111118;
+    border: 1px solid rgba(142, 45, 226, 0.3);
+    border-radius: 20px;
+    padding: 30px;
+    transition: 0.4s ease;
+}
+
+.tag-backend {
+
+    display: inline-block;
+    background: rgba(142, 45, 226, 0.2);
+    color: #8e2de2;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.card-backend h3 { 
+        font-size: 20px;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.card-backend p {
+    font-size: 14px;
+    color: #aaa;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.tecnologias {
+    margin-bottom: 20px;
+}
+
+.tecnologias span {
+    display: inline-block;
+    background: #1a1a22;
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    margin: 4px 4px 0 0;
+    color: #ccc;
+}
+
+.btn-github {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #8e2de2, #4a00e0);
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.card-backend:hover {
+    transform: translateY(-10px);
+    border: 1px solid #8e2de2;
+    box-shadow: 0 0 25px rgba(142, 45, 226, 0.4);
+}
+
+
+
+/* Habilidades */
+.habilidades-container {
+    text-align: center;
+    padding: 60px 20px;
+    background: #0f0f0f;
+    color: white;
+}
+
+.habilidades-container h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #a020f0;
+}
+
+.habilidades-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.habilidade-card {
+    background: #1a1a1a;
+    padding: 25px;
+    border-radius: 15px;
+    width: 280px;
+    text-align: center;
+    border: 2px solid transparent;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(160, 32, 240, 0.2);
+}
+
+.habilidade-card i {
+    font-size: 40px;
+    color: #a020f0;
+    margin-bottom: 15px;
+}
+
+.habilidade-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.habilidade-card p {
+    font-size: 14px;
+    color: #ccc;
+}
+
+/* 🔥 HOVER */
+.habilidade-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    border-color: #a020f0;
+    box-shadow: 0 10px 25px rgba(160, 32, 240, 0.5);
+}
+
+
+/*section de serviços */
+
+.servicos-container {
+    text-align: center;
+    padding: 60px 20px;
+    background: #0f0f0f;
+    color: white;
+}
+
+.servicos-container h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #a020f0;
+}
+
+.servicos-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.servico-card {
+    background: #1a1a1a;
+    padding: 25px;
+    border-radius: 15px;
+    width: 280px;
+    text-align: center;
+    border: 2px solid transparent;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(160, 32, 240, 0.2);
+}
+
+.servico-card i {
+    font-size: 40px;
+    color: #a020f0;
+    margin-bottom: 15px;
+}
+
+.servico-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.servico-card p {
+    font-size: 14px;
+    color: #ccc;
+}
+
+/* 🔥 efeito ao passar o mouse */
+.servico-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    border-color: #a020f0;
+    box-shadow: 0 10px 25px rgba(160, 32, 240, 0.5);
+}
+
+/* Contatos */
+
+#contato {
+    padding: 100px 20px;
+    background: linear-gradient(180deg, #0f0f1a, #0b0b12);
+    text-align: center;
+}
+
+#contato h2 {
+    font-size: 32px;
+    margin-bottom: 60px;
+    color: #ffffff;
+    letter-spacing: 2px;
+}
+
+.contato-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.contato-card {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 30px 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(142, 45, 226, 0.2);
+
+}
+
+.contato-card i {
+    font-size: 28px;
+    color: #8e2de2;
+    background: rgba(142, 45, 226, 0.1);
+    padding: 18px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    transition: 0.4s;
+}
+
+.contato-card h3 {
+    color: white;
+    margin-bottom: 5px;
+}
+
+#contato p {
+    color: var(--cinza-claro);
+}
+
+.contato-card:hover {
+    transform: translateY(-10px);
+    border: 1px solid #8e2de2;
+    box-shadow: 0 0 25px rgba(142, 45, 226, 0.4);
+}

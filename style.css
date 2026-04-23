@@ -1,0 +1,89 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+    font-family: Arial;
+}
+
+.wrapper {
+    width: 1200px;
+    display: flex;
+}
+
+.menu {
+    width: 20%;
+    background-color: #375470;
+    padding: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.menu a:hover {
+    color: #17c19f;
+}
+
+.main {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+}
+
+.header img {
+    height: 150px;
+    object-fit: cover;
+}
+
+.content {
+    background-color: white;
+    padding: 20px;
+}
+
+.contato {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.mapa {
+    
+    margin : auto;
+}
+
+.footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Habilidades */
+#habilidades {
+    padding: 100px 20px;
+    background: #0f0f0f;
+}
+
+.skills-container {
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+#habilidades h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 30px;
+}
